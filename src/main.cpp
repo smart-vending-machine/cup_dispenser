@@ -26,14 +26,14 @@ void setup() {
 
 void loop() {
     // 100 → 120 올라가기
-    for (int angle = 0; angle <= 40; angle += 2) {
+    for (int angle = 0; angle <= 50; angle += 2) {
         servo1.write(100 + angle);   // 100 → 120
         servo2.write(100 - angle);   // 100 → 80
         delay(100);
     }
 
     // 120 → 100 내려오기
-    for (int angle = 40; angle >= 0; angle -= 2) {
+    for (int angle = 50; angle >= 0; angle -= 2) {
         servo1.write(100 + angle);   // 120 → 100
         servo2.write(100 - angle);   // 80 → 100
         delay(100);
